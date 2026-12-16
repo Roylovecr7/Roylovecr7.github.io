@@ -1,5 +1,6 @@
-:HL["/_next/static/chunks/0q2hc7dkj9d_l.css","style"]
+:HL["/_next/static/css/b86b764b626f0b8c.css","style"]
+:HL["/_next/static/css/ca5ed2ffbd14a6c4.css","style"]
 :HL["/covers/transportation-research-part-f.jpg","image"]
 :HL["/covers/international-journal-of-human-computer-interaction.jpg","image"]
 :HL["/covers/hcii-2025-lncs-15776.jpg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"publications","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"VX-SVCgXuwc_Kkg6YOFpZ"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"publications","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"cUd2_A6GA4YTB1gzNlTef"}
